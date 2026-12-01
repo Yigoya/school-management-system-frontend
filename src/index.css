@@ -1,0 +1,66 @@
+@tailwind base;
+@import "tailwindcss";
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color: #111827; /* slate-900 */
+  }
+  
+  body {
+    min-height: 100vh;
+    background-color: #f9fafb; /* gray-50 */
+  }
+
+  /* Reset the root element to take full width */
+  #root {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+  }
+}
+
+@layer components {
+  .btn {
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    border-radius: 0.375rem;
+    transition-property: color, background-color, border-color;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+  
+  .btn-primary {
+    background-color: #0c8ee9; /* primary-500 */
+    color: white;
+  }
+  
+  .btn-primary:hover {
+    background-color: #0270c3; /* primary-600 */
+  }
+  
+  .btn-secondary {
+    background-color: #f4b800; /* secondary-500 */
+    color: #0a406f; /* primary-900 */
+  }
+  
+  .btn-secondary:hover {
+    background-color: #d99000; /* secondary-600 */
+  }
+  
+  .input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db; /* gray-300 */
+    border-radius: 0.375rem;
+  }
+  
+  .input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(12, 142, 233, 0.5); /* primary-500 */
+    border-color: transparent;
+  }
+}
